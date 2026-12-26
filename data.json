@@ -1,0 +1,26 @@
+{
+ "hub": "3d-oborudovanie",
+ "url": "https://tebiz.ru/3d-oborudovanie",
+ "publisher": "Tebiz Group",
+ "license": "CC-BY-4.0",
+ "reports": [
+  {
+   "slug": "rynok-3d-printerov-v-rossii",
+   "title": "Анализ рынка 3D принтеров в России",
+   "label": "3D-принтеры",
+   "url": "https://tebiz.ru/mi/rynok-3d-printerov-v-rossii"
+  },
+  {
+   "slug": "rynok-3d-skanerov-v-rossii",
+   "title": "Анализ рынка 3D сканеров в России",
+   "label": "3D-сканеры",
+   "url": "https://tebiz.ru/mi/rynok-3d-skanerov-v-rossii"
+  },
+  {
+   "slug": "rynok-3d-ruchek-v-rossii",
+   "title": "Анализ рынка 3D ручек в России",
+   "label": "3D-ручки",
+   "url": "https://tebiz.ru/mi/rynok-3d-ruchek-v-rossii"
+  }
+ ]
+}
