@@ -1,26 +1,73 @@
 {
- "hub": "3d-oborudovanie",
- "url": "https://tebiz.ru/3d-oborudovanie",
- "publisher": "Tebiz Group",
- "license": "CC-BY-4.0",
- "reports": [
-  {
-   "slug": "rynok-3d-printerov-v-rossii",
-   "title": "Анализ рынка 3D принтеров в России",
-   "label": "3D-принтеры",
-   "url": "https://tebiz.ru/mi/rynok-3d-printerov-v-rossii"
+  "publisher": "Tebiz Group",
+  "source": "База данных Tebiz Group",
+  "license": "CC-BY-4.0",
+  "market": {
+    "hub": "3d-oborudovanie",
+    "title": "3D-принтеры",
+    "url": "https://tebiz.ru/3d-oborudovanie"
   },
-  {
-   "slug": "rynok-3d-skanerov-v-rossii",
-   "title": "Анализ рынка 3D сканеров в России",
-   "label": "3D-сканеры",
-   "url": "https://tebiz.ru/mi/rynok-3d-skanerov-v-rossii"
+  "signals": {
+    "trends": [
+      "Волатильный рынок",
+      "Рост производства",
+      "Рост рентабельности производителей",
+      "Тренд на импортозамещение"
+    ],
+    "patterns": [
+      "Премиум-сегмент более 35%",
+      "Китай, Австрия"
+    ]
   },
-  {
-   "slug": "rynok-3d-ruchek-v-rossii",
-   "title": "Анализ рынка 3D ручек в России",
-   "label": "3D-ручки",
-   "url": "https://tebiz.ru/mi/rynok-3d-ruchek-v-rossii"
-  }
- ]
+  "players": {
+    "manufacturers": [
+      "ООО `РОСАТ`",
+      "АО `РОББО`",
+      "ООО `ОНСИНТ`",
+      "ООО `Ф2 ИННОВАЦИИ`",
+      "ООО `РОБОТЕХ`",
+      "ЗАО `БИОГРАД`",
+      "ООО `ПИКАСО 3Д`",
+      "ООО `ТРИДЕКЬЮ`",
+      "АО `МЗТО`",
+      "ООО `ТОТАЛЗЕД`"
+    ],
+    "brands": [
+      "CREALITY 3D",
+      "FLASHFORGE",
+      "EOS",
+      "ANYCUBIC",
+      "HARDLIGHT",
+      "SOLIDSCAPE",
+      "FORMLABS",
+      "FLYINGBEAR",
+      "DOWELL",
+      "PROJET",
+      "RAYSHAPE",
+      "PURPLE DANCE",
+      "THE COOL TOOL",
+      "GEEETECH",
+      "JGMAKER"
+    ]
+  },
+  "markets": [
+    {
+      "slug": "rynok-3d-printerov-v-rossii",
+      "title": "Анализ рынка 3D принтеров в России",
+      "label": "3D-принтеры",
+      "url": "https://tebiz.ru/mi/rynok-3d-printerov-v-rossii"
+    },
+    {
+      "slug": "rynok-3d-skanerov-v-rossii",
+      "title": "Анализ рынка 3D сканеров в России",
+      "label": "3D-сканеры",
+      "url": "https://tebiz.ru/mi/rynok-3d-skanerov-v-rossii"
+    },
+    {
+      "slug": "rynok-3d-ruchek-v-rossii",
+      "title": "Анализ рынка 3D ручек в России",
+      "label": "3D-ручки",
+      "url": "https://tebiz.ru/mi/rynok-3d-ruchek-v-rossii"
+    }
+  ]
 }
